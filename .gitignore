@@ -1,7 +1,5 @@
 # Node
 node_modules/
-.env
-.env.local
 .env*.local
 
 # Next.js build output
@@ -12,3 +10,9 @@ next-env.d.ts
 # OS
 .DS_Store
 Thumbs.db
+
+# test output
+/coverage
+/playwright-report
+/test-results
+config.bat
